@@ -1,0 +1,45 @@
+# Build directories
+build/
+object/
+*.o
+*.obj
+*.a
+*.lib
+
+# IDE files
+.ccsproject
+.cproject
+.project
+.settings/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build artifacts
+*.elf
+*.out
+*.hex
+*.bin
+*.map
+
+# Dependencies
+freertos/
+c2000ware_libraries/
+node_modules/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Python
+__pycache__/
+*.pyc
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
